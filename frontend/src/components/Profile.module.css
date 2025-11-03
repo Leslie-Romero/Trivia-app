@@ -1,0 +1,70 @@
+.profileContainer {
+    margin: 2vh 25vw 2vh 25vw;
+    padding: 20px;
+    border-radius: 25px;
+    border: 2px solid purple;
+    background-color: rgba(128, 0, 128, 0.2);
+}
+
+.profileTitle {
+    margin-top: 0;
+    text-align: center;
+    color: purple;
+}
+
+.profileInfo {
+    color: purple;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.profileData {
+    font-size: 1.5rem;
+}
+
+.import {
+    border-radius: 30px;
+    background-color: rgba(128, 0, 128, 0.3);
+    border: 0px;
+    font-size: 1.5rem;
+    color: purple;
+    padding: 15px;
+    margin: 20px;
+    display: block;
+}
+
+.import:hover {
+    background-color: rgba(128, 0, 128, 0.4);
+    cursor: pointer;
+}
+
+.center {
+    margin: 0;
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+
+@media screen and (max-width: 500px){
+    .profileContainer {
+        margin: 10%;
+    }
+    .profileInfo {
+        text-align: center;
+    }
+    .profileData {
+        text-align: center;
+        margin: 0;
+    }
+    .import {
+        font-size: 1.2rem;
+    }
+    .center {
+        top: 80%;
+    }
+    p {
+        margin: 10%;
+    }
+}

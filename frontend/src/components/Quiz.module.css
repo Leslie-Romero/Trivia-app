@@ -1,0 +1,139 @@
+.btn {
+    border-radius: 25px;
+    background-color: rgba(128, 0, 128, 0.6);
+    border: 0px;
+    font-size: 3.5vh;
+    padding: 5%;
+    margin: 1.5%;
+    width: 45%;
+    vertical-align: middle;
+    height: 20vh;
+    font-weight: bold;
+    overflow-wrap: break-word;
+}
+
+.btn:hover {
+    background-color: rgba(128, 0, 128, 0.8);
+    cursor: pointer;
+}
+
+.btn:focus {
+    background-color: rgba(128, 0, 128, 0.8);
+    border: 5px solid rgb(113, 0, 113);
+}
+
+.quizBody {
+    margin: 40px;
+}
+
+.quizHeader {
+    font-size: 2rem;
+    font-weight: bold;
+    color: purple;
+}
+
+.questionBody {
+    text-align: center;
+    margin-left: 10%;
+    margin-right: 10%;
+    font-size: 1.5rem;
+    color: black;
+}
+
+.question {
+    font-weight: bold;
+}
+
+.next, .restart {
+    border-radius: 30px;
+    background-color: rgba(128, 0, 128, 0.3);
+    border: 0px;
+    font-size: 22px;
+    color: purple;
+    padding: 15px;
+    margin: 20px;
+    display: block;
+    text-align: right;
+}
+
+.next {
+    float: right;
+}
+
+.next:hover, .restart:hover {
+    background-color: rgba(128, 0, 128, 0.4);
+    cursor: pointer;
+}
+
+.completed {
+    color: purple;
+    font-size: 2.5rem;
+    text-align: center;
+    margin-top: 70px;
+}
+
+.questionNumber {
+    font-size: 22px;
+    color: rgba(128, 0, 128, 0.4);
+}
+
+.stats, .statsTotal, .statsSecondary {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.statsTotal {
+    color: purple;
+}
+
+.statsSecondary {
+    color : rgba(128, 0, 128, 0.4);
+}
+
+.center {
+    margin: 0;
+    position: absolute;
+    top: 95%;
+    left: 50%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+
+@media screen and (max-width: 500px){
+    .questionNumber {
+        text-align: center;
+        font-size: 50%;
+    }
+    .stats, .statsTotal, .statsSecondary {
+        font-size: 1rem;
+        font-weight: bold;
+        text-align: center;
+    }
+    .questionBody {
+        font-size: 70%;
+        margin: 5%;
+    }
+    .btn {
+        font-size: 2vh;
+        padding: 5%;
+        width: 80%;
+        height: 10vh;
+    }
+    .center {
+        top: 90%;
+    }
+    .completed {
+        color: purple;
+        font-size: 2rem;
+        text-align: center;
+        margin-top: 70px;
+    }
+    .next, .restart {
+        font-size: 1rem;
+    }
+    .next {
+        border-radius: 25px;
+        margin-right: 0;
+    }
+}

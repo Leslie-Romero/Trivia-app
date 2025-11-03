@@ -1,0 +1,3134 @@
+[{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ac7"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "Dihydrogen Monoxide was banned due to health risks after being discovered in 1983 inside swimming pools and drinking water.",
+  "correct_answer": "False",
+  "incorrect_answers": [
+    "True"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ac8"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "What is the name of the antagonist group in Danganronpa Another Episode: Ultra Despair Girls?",
+  "correct_answer": "Warriors of Hope",
+  "incorrect_answers": [
+    "The Monokubs",
+    "Warriors of Despair",
+    "The Ultimate Despair"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ac9"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "&quot;27 Club&quot; is a term used to refer to a list of famous actors, musicians, and artists who died at the age of 27.",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50aca"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "The Lego Group was founded in 1932.",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50acb"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "Which of the following landmarks is not located in New York City?",
+  "correct_answer": "Lincoln Memorial",
+  "incorrect_answers": [
+    "Empire State Building",
+    "Times Square",
+    "Central Park"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50acc"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "Which one of the following rhythm games was made by Harmonix?",
+  "correct_answer": "Rock Band",
+  "incorrect_answers": [
+    "Meat Beat Mania",
+    "Guitar Hero Live",
+    "Dance Dance Revolution"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50acd"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "The National Animal of Scotland is the Unicorn.",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ace"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "In DC comics where does the Green Arrow (Oliver Queen) live?",
+  "correct_answer": "Star City",
+  "incorrect_answers": [
+    "Central City",
+    "Gotham City",
+    "Metropolis"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50acf"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "In 2010, Twitter and the United States Library of Congress partnered together to archive every tweet by American citizens.",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ad0"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "What is the name of the main Character from the Series: Dead Space?",
+  "correct_answer": "Isaac Clarke",
+  "incorrect_answers": [
+    "Ellen Ripley",
+    "Commander Shepard",
+    "Captain Kirk"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ad1"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "Terry Gilliam was an animator that worked with which British comedy group?",
+  "correct_answer": "Monty Python",
+  "incorrect_answers": [
+    "The Goodies&lrm;",
+    "The League of Gentlemen&lrm;",
+    "The Penny Dreadfuls"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ad2"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "Slovakia is a member of European Union-",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ad3"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "You can legally drink alcohol while driving in Mississippi.",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ad4"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "Which of these colours is NOT featured in the logo for Google?",
+  "correct_answer": "Pink",
+  "incorrect_answers": [
+    "Yellow",
+    "Blue",
+    "Green"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ad5"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "The Great Wall of China is visible from the moon.",
+  "correct_answer": "False",
+  "incorrect_answers": [
+    "True"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ad6"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "In &quot;Katamari Damacy&quot;, you control a character known as:",
+  "correct_answer": "The Prince",
+  "incorrect_answers": [
+    "Fujio",
+    "Ichigo ",
+    "Foomin"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ad7"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "Who is the author of Jurassic Park?",
+  "correct_answer": "Michael Crichton",
+  "incorrect_answers": [
+    "Peter Benchley",
+    "Chuck Paluhniuk",
+    "Irvine Welsh"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ad8"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "How would one say goodbye in Spanish?",
+  "correct_answer": "Adi&oacute;s",
+  "incorrect_answers": [
+    " Hola",
+    "Au Revoir",
+    "Salir"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ad9"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "All strawberries are red.",
+  "correct_answer": "False",
+  "incorrect_answers": [
+    "True"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ada"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "When was the Playstation 3 released?",
+  "correct_answer": "November 11, 2006",
+  "incorrect_answers": [
+    "January 8, 2007",
+    "December 25, 2007",
+    "July 16, 2006"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50adb"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "Of the following months, which has the most amount of days?",
+  "correct_answer": "December",
+  "incorrect_answers": [
+    "April",
+    "September",
+    "November "
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50adc"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "When someone is cowardly, they are said to have what color belly?",
+  "correct_answer": "Yellow",
+  "incorrect_answers": [
+    "Green",
+    "Red",
+    "Blue"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50add"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "Who played General Aladeen in The Dictator?",
+  "correct_answer": "Sacha Baron Cohen",
+  "incorrect_answers": [
+    "Johnny Depp",
+    "James Franco",
+    "Leonardo Dicaprio"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ade"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "What is the largest organ of the human body?",
+  "correct_answer": "Skin",
+  "incorrect_answers": [
+    "Heart",
+    "large Intestine",
+    "Liver"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50adf"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "Which American president appears on a one dollar bill?",
+  "correct_answer": "George Washington",
+  "incorrect_answers": [
+    "Thomas Jefferson",
+    "Abraham Lincoln",
+    "Benjamin Franklin"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ae0"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "The New York Times slogan is, &ldquo;All the News That&rsquo;s Fit to&hellip;&rdquo;",
+  "correct_answer": "Print",
+  "incorrect_answers": [
+    "Digest",
+    "Look",
+    "Read"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ae1"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": " Which chemical element, number 11 in the Periodic table, has the symbol Na?",
+  "correct_answer": "Sodium",
+  "incorrect_answers": [
+    "Carbon",
+    "Lead",
+    "Nitrogen"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ae2"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "The Hyundai Motor Company was founded in which country?",
+  "correct_answer": "South Korea",
+  "incorrect_answers": [
+    "Russia",
+    "Japan",
+    "China"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ae3"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "What is the official language of Brazil?",
+  "correct_answer": "Portuguese",
+  "incorrect_answers": [
+    "Brazilian",
+    "Spanish",
+    "English"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ae4"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "Which one of these is not a typical European sword design?",
+  "correct_answer": "Scimitar",
+  "incorrect_answers": [
+    "Falchion",
+    "Ulfberht",
+    "Flamberge"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ae5"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "If you are caught &quot;Goldbricking&quot;, what are you doing wrong?",
+  "correct_answer": "Slacking",
+  "incorrect_answers": [
+    "Smoking",
+    "Stealing",
+    "Cheating"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ae6"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "Who is depicted on the US hundred dollar bill?",
+  "correct_answer": "Benjamin Franklin",
+  "incorrect_answers": [
+    "George Washington",
+    "Abraham Lincoln",
+    "Thomas Jefferson"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ae7"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "What was the nickname given to the Hughes H-4 Hercules, a heavy transport flying boat which achieved flight in 1947?",
+  "correct_answer": "Spruce Goose",
+  "incorrect_answers": [
+    "Noah&#039;s Ark",
+    "Fat Man",
+    "Trojan Horse"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ae8"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "What geometric shape is generally used for stop signs?",
+  "correct_answer": "Octagon",
+  "incorrect_answers": [
+    "Hexagon",
+    "Circle",
+    "Triangle"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50ae9"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "What is the Zodiac symbol for Gemini?",
+  "correct_answer": "Twins",
+  "incorrect_answers": [
+    "Fish",
+    "Scales",
+    "Maiden"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50aea"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "In the English language, what is the name of the &quot;&amp;&quot; character?",
+  "correct_answer": "Ampersand",
+  "incorrect_answers": [
+    "Eightslash",
+    "And Sign",
+    "Obelus "
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50aeb"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "The &ldquo;fairy&rdquo; type made it&rsquo;s debut in which generation of the Pokemon core series games?",
+  "correct_answer": "6th",
+  "incorrect_answers": [
+    "2nd",
+    "7th",
+    "4th"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50aec"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "What was the first ever London Underground line to be built?",
+  "correct_answer": "Metropolitan Line",
+  "incorrect_answers": [
+    "Circle Line",
+    "Bakerloo Line",
+    "Victoria Line"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50aed"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "Which of the following is not an Ivy League University?",
+  "correct_answer": "Stanford",
+  "incorrect_answers": [
+    "University of Pennsylvania",
+    "Harvard",
+    "Princeton"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50aee"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "What is the name of NASA&rsquo;s most famous space telescope?",
+  "correct_answer": "Hubble Space Telescope",
+  "incorrect_answers": [
+    "Big Eye",
+    "Death Star",
+    "Millenium Falcon"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50aef"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "Which of these Marvel games was released on the Playstation 2?",
+  "correct_answer": "Spider-Man 2",
+  "incorrect_answers": [
+    "Silver Surfer",
+    "Howard the Duck",
+    "Wolverine: Adamantium Rage"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50af0"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "What zodiac sign is represented by a pair of scales?",
+  "correct_answer": "Libra",
+  "incorrect_answers": [
+    "Aries",
+    "Capricorn",
+    "Sagittarius"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50af1"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "Vietnam&#039;s national flag is a red star in front of a yellow background.",
+  "correct_answer": "False",
+  "incorrect_answers": [
+    "True"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50af2"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "The file hosting service, &quot;Google Drive&quot; was launched on what day?",
+  "correct_answer": "April 24, 2012",
+  "incorrect_answers": [
+    "January 12, 2014",
+    "November 14, 2008",
+    "January 20, 2010"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50af3"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "What is the name of the company in Lethal Company?",
+  "correct_answer": "The Company",
+  "incorrect_answers": [
+    "Planet Scrap Co.",
+    "Lethal Robotics",
+    "Gordian Shipping Co."
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50af4"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "In which fast food chain can you order a Jamocha Shake?",
+  "correct_answer": "Arby&#039;s",
+  "incorrect_answers": [
+    "McDonald&#039;s",
+    "Burger King",
+    "Wendy&#039;s"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50af5"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "Who is the youngest person to receive a Nobel Prize?",
+  "correct_answer": "Malala Yousafzai",
+  "incorrect_answers": [
+    "Lawrence Bragg",
+    "Werner Heisenberg",
+    "Yasser Arafat"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50af6"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "What is the French word for &quot;hat&quot;?",
+  "correct_answer": "Chapeau",
+  "incorrect_answers": [
+    "Bonnet",
+    " &Eacute;charpe",
+    " Casque"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50af7"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "What are Panama hats made out of?",
+  "correct_answer": "Straw",
+  "incorrect_answers": [
+    "Silk",
+    "Hemp",
+    "Flax"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8cc05b57d430d5f50af8"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "What does the &#039;S&#039; stand for in the abbreviation SIM, as in SIM card? ",
+  "correct_answer": "Subscriber",
+  "incorrect_answers": [
+    "Single",
+    "Secure",
+    "Solid"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f4c"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What is the capital of the US State of New York?",
+  "correct_answer": "Albany",
+  "incorrect_answers": [
+    "Buffalo",
+    "New York",
+    "Rochester"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f4d"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What is the capital of Spain?",
+  "correct_answer": "Madrid",
+  "incorrect_answers": [
+    "Barcelona",
+    "Sevilla",
+    "Toledo"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f4e"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What is the name of New Zealand&#039;s indigenous people?",
+  "correct_answer": "Maori",
+  "incorrect_answers": [
+    "Vikings",
+    "Polynesians",
+    "Samoans"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f4f"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Greenland is covered with grass and Iceland covered with ice.",
+  "correct_answer": "False",
+  "incorrect_answers": [
+    "True"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f50"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What is the 15th letter of the Greek alphabet?",
+  "correct_answer": "Omicron (&Omicron;)",
+  "incorrect_answers": [
+    "Sigma (&Sigma;)",
+    "Pi (&Pi;)",
+    "Nu (&Nu;)"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f51"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What is the capital of India?",
+  "correct_answer": "New Delhi",
+  "incorrect_answers": [
+    "Beijing",
+    "Montreal",
+    "Tithi"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f52"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What is the Capital of the United States?",
+  "correct_answer": "Washington, D.C.",
+  "incorrect_answers": [
+    "Los Angelas, CA",
+    "New York City, NY",
+    "Houston, TX"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f53"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Which nation claims ownership of Antarctica?",
+  "correct_answer": "No one, but there are claims.",
+  "incorrect_answers": [
+    "United States of America",
+    "United Nations",
+    "Australia"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f54"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What is Laos?",
+  "correct_answer": "Country",
+  "incorrect_answers": [
+    "Region",
+    "River",
+    "City"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f55"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What is the smallest country in the world?",
+  "correct_answer": "Vatican City",
+  "incorrect_answers": [
+    "Maldives",
+    "Monaco",
+    "Malta"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f56"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Which country was NOT part of the Soviet Union?",
+  "correct_answer": "Romania",
+  "incorrect_answers": [
+    "Turkmenistan",
+    "Belarus",
+    "Tajikistan"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f57"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "A group of islands is called an &#039;archipelago&#039;.",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f58"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Which US state is nicknamed &quot;The Golden State&quot;?",
+  "correct_answer": "California",
+  "incorrect_answers": [
+    "Florida",
+    "New Mexico",
+    "Alaska"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f59"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Which US state has the highest population?",
+  "correct_answer": "California",
+  "incorrect_answers": [
+    "New York",
+    "Texas",
+    "Florida"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f5a"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Which country is the home of the largest Japanese population outside of Japan?",
+  "correct_answer": "Brazil",
+  "incorrect_answers": [
+    "China",
+    "Russia",
+    "The United States"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f5b"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "The body of the Egyptian Sphinx was based on which animal?",
+  "correct_answer": "Lion",
+  "incorrect_answers": [
+    "Bull",
+    "Horse",
+    "Dog"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f5c"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Rhode Island is actually located on the US mainland, despite its name.",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f5d"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "How many stars are featured on New Zealand&#039;s flag?",
+  "correct_answer": "4",
+  "incorrect_answers": [
+    "5",
+    "2",
+    "0"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f5e"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What is the name of the peninsula containing Spain and Portugal?",
+  "correct_answer": "Iberian Peninsula",
+  "incorrect_answers": [
+    "European Peninsula",
+    "Peloponnesian Peninsula",
+    "Scandinavian Peninsula"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f5f"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What is the capital of Denmark?",
+  "correct_answer": "Copenhagen",
+  "incorrect_answers": [
+    "Aarhus",
+    "Odense",
+    "Aalborg"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f60"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Harvard University is located in which city?",
+  "correct_answer": "Cambridge",
+  "incorrect_answers": [
+    "Providence",
+    "New York",
+    "Washington D.C."
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f61"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What name was historically used for the Turkish city currently known as Istanbul?",
+  "correct_answer": "Constantinople",
+  "incorrect_answers": [
+    "H&uuml;davendigar",
+    "S&ouml;ğ&uuml;t",
+    "Adrianople"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f62"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Which of these is the name of the largest city in the US state Tennessee?",
+  "correct_answer": "Memphis",
+  "incorrect_answers": [
+    "Thebes",
+    "Alexandria",
+    "Luxor"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f63"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "All of the following are classified as Finno-Ugric languages EXCEPT:",
+  "correct_answer": "Samoyedic",
+  "incorrect_answers": [
+    "Hungarian",
+    "Finnish",
+    "Estonian"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f64"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Which country does Austria not border?",
+  "correct_answer": "France",
+  "incorrect_answers": [
+    "Slovenia",
+    "Switzerland",
+    "Slovakia"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f65"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "The derisive acronym &quot;PIIGS&quot; refers to which of the following European countries and their economic statuses?",
+  "correct_answer": "Portugal, Ireland, Italy, Greece, Spain",
+  "incorrect_answers": [
+    "Poland, Iceland, Italy, Greece, Serbia",
+    "Poland, Iceland, Italy, Greenland, Spain",
+    "Portugal, Iceland, Ireland, Greece, Serbia"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f66"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "In which country is the city of Rio de Janeiro?",
+  "correct_answer": "Brazil",
+  "incorrect_answers": [
+    "Peru",
+    "Chile",
+    "Venezuela"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f67"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Portugal&#039;s modern territory was once a part of the Roman Empire.",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f68"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What is the only state in the United States that does not have a flag in a shape with 4 edges?",
+  "correct_answer": "Ohio",
+  "incorrect_answers": [
+    "Florida",
+    "Idaho",
+    "New Mexico"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f69"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "San Marino is the only country completely surrounded by another country.",
+  "correct_answer": "False",
+  "incorrect_answers": [
+    "True"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f6a"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Which UK country features a dragon on their flag?",
+  "correct_answer": "Wales",
+  "incorrect_answers": [
+    "England",
+    "North Ireland",
+    "Scotland"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f6b"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What is the capital of Indonesia?",
+  "correct_answer": "Jakarta",
+  "incorrect_answers": [
+    "Bandung",
+    "Medan",
+    "Palembang"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f6c"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Which of the following languages does NOT use the Latin alphabet?",
+  "correct_answer": "Georgian",
+  "incorrect_answers": [
+    "Turkish",
+    "Swahili",
+    "Vietnamese"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f6d"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Nova Scotia is on the east coast of Canada.",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f6e"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Which of the following Japanese islands is the biggest?",
+  "correct_answer": "Honshu",
+  "incorrect_answers": [
+    "Hokkaido",
+    "Shikoku",
+    "Kyushu"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f6f"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Tokyo is the capital of Japan.",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f70"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What is Canada&#039;s smallest province?",
+  "correct_answer": "Prince Edward Island",
+  "incorrect_answers": [
+    "New Brunswick",
+    "Nova Scotia",
+    "Yukon"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f71"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Where would you find the &quot;Spanish Steps&quot;?",
+  "correct_answer": "Rome, Italy",
+  "incorrect_answers": [
+    "Barcelona, Spain",
+    "Berlin, Germany",
+    "London, England"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f72"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Which of the following former Yugoslavian states is landlocked?",
+  "correct_answer": "Serbia",
+  "incorrect_answers": [
+    "Bosnia and Herzegovina",
+    "Montenegro",
+    "Croatia"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f73"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What is the largest country in the world ?",
+  "correct_answer": "Russian Federation",
+  "incorrect_answers": [
+    "China",
+    "Canada",
+    "Brazil"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f74"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Which small country is located between the borders of France and Spain?",
+  "correct_answer": "Andorra",
+  "incorrect_answers": [
+    "San Marino",
+    "Vatican City",
+    "Lichtenstein"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f75"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "The Space Needle is located in which city?",
+  "correct_answer": "Seattle",
+  "incorrect_answers": [
+    "Los Angles",
+    "Toronto",
+    "Vancouver"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f76"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What is the capital of South Korea?",
+  "correct_answer": "Seoul",
+  "incorrect_answers": [
+    "Pyongyang",
+    "Taegu",
+    "Kitakyushu"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f77"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What is the Polish city known to Germans as Danzig?",
+  "correct_answer": "Gdańsk",
+  "incorrect_answers": [
+    "Warsaw",
+    "Zakopane",
+    "Poznań"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f78"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What state is the largest state of the United States of America?",
+  "correct_answer": "Alaska",
+  "incorrect_answers": [
+    "California",
+    "Texas",
+    "Washington"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f79"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What colour is the circle on the Japanese flag?",
+  "correct_answer": "Red",
+  "incorrect_answers": [
+    "White",
+    "Yellow",
+    "Black"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f7a"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "New Haven is the capital city of the state of Connecticut in the United States.",
+  "correct_answer": "False",
+  "incorrect_answers": [
+    "True"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f7b"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "What is the capital of Scotland?",
+  "correct_answer": "Edinburgh",
+  "incorrect_answers": [
+    "Glasgow",
+    "Dundee",
+    "London"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f7c"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Hungary is the only country in the world beginning with H.",
+  "correct_answer": "False",
+  "incorrect_answers": [
+    "True"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d270bca1777890f4f7d"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Geography",
+  "question": "Which city is the capital of the United States of America?",
+  "correct_answer": "Washington D.C",
+  "incorrect_answers": [
+    "Seattle",
+    "Albany",
+    "Los Angeles"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f962627b"
+  },
+  "type": "multiple",
+  "difficulty": "hard",
+  "category": "Celebrities",
+  "question": "Billy Herrington is from which US state?",
+  "correct_answer": "New York",
+  "incorrect_answers": [
+    "Arizona",
+    "California",
+    "Georgia"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f962627c"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "Which TV chef wrote an autobiography titled &quot;Humble Pie&quot;?",
+  "correct_answer": "Gordon Ramsay",
+  "incorrect_answers": [
+    "Jamie Oliver",
+    "Ainsley Harriott",
+    "Antony Worrall Thompson"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f962627d"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "Which of these celebrities was not a member of the Jackson 5?",
+  "correct_answer": "Bo Jackson",
+  "incorrect_answers": [
+    "Tito Jackson",
+    "Jermaine Jackson",
+    "Marlon Jackson"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f962627e"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "What was the name of Marilyn Monroe&#039;s first husband?",
+  "correct_answer": "James Dougherty",
+  "incorrect_answers": [
+    "Joe Dimaggio",
+    "Kirk Douglas",
+    "Arthur Miller"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f962627f"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "What is the real name of &quot;moot&quot;, founder of the imageboard 4chan?",
+  "correct_answer": "Christopher Poole",
+  "incorrect_answers": [
+    "Mark Zuckerberg",
+    "Allison Harvard",
+    "Catie Wayne"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626280"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "What year was O.J. Simpson aquitted of his murder charges?",
+  "correct_answer": "1995",
+  "incorrect_answers": [
+    "1992",
+    "1996",
+    "1991"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626281"
+  },
+  "type": "multiple",
+  "difficulty": "hard",
+  "category": "Celebrities",
+  "question": "Who was Donald Trump&#039;s first wife?",
+  "correct_answer": "Ivana Zeln&iacute;čkov&aacute;",
+  "incorrect_answers": [
+    "Melania Knauss",
+    "Marla Maples",
+    "Nancy Davis"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626282"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "Who is &quot;James Rolfe&quot; better known as?",
+  "correct_answer": "The Angry Video Game Nerd",
+  "incorrect_answers": [
+    "TotalBiscuit",
+    "PeanutButterGamer",
+    "PewDiePie"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626283"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "Which television show has Dan Gheesling been on?",
+  "correct_answer": "Big Brother",
+  "incorrect_answers": [
+    "Jeopardy",
+    "Survivor",
+    "The Bachelor"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626284"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "Which of these people is NOT a part of the Internet comedy group Mega64?",
+  "correct_answer": "Jon Jafari",
+  "incorrect_answers": [
+    "Rocco Botte",
+    "Derrick Acosta",
+    "Shawn Chatfield"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626285"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "Where was Kanye West born?",
+  "correct_answer": "Atlanta, Georgia",
+  "incorrect_answers": [
+    "Chicago, Illinois",
+    "Los Angeles, California",
+    "Detroit, Michigan"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626286"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "What year did radio icon Howard Stern start a job at radio station WNBC?",
+  "correct_answer": "1982",
+  "incorrect_answers": [
+    "1985",
+    "1984",
+    "1995"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626287"
+  },
+  "type": "multiple",
+  "difficulty": "hard",
+  "category": "Celebrities",
+  "question": "Which school in Surrey, England did Steve Backshall attend?",
+  "correct_answer": "Collingwood College",
+  "incorrect_answers": [
+    "Tomlinscote School",
+    "Kings International College",
+    "Lyndhurst School"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626288"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Celebrities",
+  "question": "What was the cause of Marilyn Monroes suicide?",
+  "correct_answer": "Drug Overdose",
+  "incorrect_answers": [
+    "Knife Attack",
+    "House Fire",
+    "Gunshot"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626289"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Celebrities",
+  "question": "By what name is Carlos Estevez better known? ",
+  "correct_answer": "Charlie Sheen",
+  "incorrect_answers": [
+    "Ricky Martin",
+    "Bruno Mars",
+    "Joaquin Phoenix"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f962628a"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Celebrities",
+  "question": "Named after a character he played in a 1969 film, what is the name of the ski resort in Utah that Robert Redford bought in 1968?",
+  "correct_answer": "Sundance",
+  "incorrect_answers": [
+    "Woodward",
+    "Turner",
+    "Booker"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f962628b"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "Which radio personality calls himself &quot;The King of All Media&quot;?",
+  "correct_answer": "Howard Stern",
+  "incorrect_answers": [
+    "Rush Limbaugh",
+    "Pete Tong",
+    "Ryan Seacrest"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f962628c"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "Donald J. Trump&#039;s Middle Name is...",
+  "correct_answer": "John",
+  "incorrect_answers": [
+    "Jeff",
+    "Jerald",
+    "Jason"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f962628d"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Celebrities",
+  "question": "What was James Coburn&#039;s last film role before his death?",
+  "correct_answer": "American Gun",
+  "incorrect_answers": [
+    "Monsters Inc",
+    "Texas Rangers",
+    "Snow Dogs"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f962628e"
+  },
+  "type": "boolean",
+  "difficulty": "hard",
+  "category": "Celebrities",
+  "question": "Lady Gaga&#039;s real name is Stefani Joanne Angelina Germanotta.",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f962628f"
+  },
+  "type": "multiple",
+  "difficulty": "hard",
+  "category": "Celebrities",
+  "question": "What was the religion of famous singer &quot;Freddie Mercury&quot;?",
+  "correct_answer": "Zoroastrianism",
+  "incorrect_answers": [
+    "Paganism",
+    "Ashurism",
+    "Judaism"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626290"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "In 2014, this new top 100 rapper who featured in &quot;Computers&quot; and &quot;Body Dance&quot; was arrested in a NYPD sting for murder.",
+  "correct_answer": "Bobby Shmurda",
+  "incorrect_answers": [
+    "DJ Snake",
+    "Swae Lee",
+    "Young Thug"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626291"
+  },
+  "type": "boolean",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "Terry Gilliam is the only American member of the comedy troupe &quot;Monty Python.&quot;",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626292"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Celebrities",
+  "question": "Gwyneth Paltrow has a daughter named...?",
+  "correct_answer": "Apple",
+  "incorrect_answers": [
+    "Lily",
+    "French",
+    "Dakota"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626293"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "Who out of these actresses is the youngest?",
+  "correct_answer": "Kiernan Shipka",
+  "incorrect_answers": [
+    "Ariel Winter",
+    "Emma Watson",
+    "Bonnie Wright"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626294"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "When was Elvis Presley born?",
+  "correct_answer": "January 8, 1935",
+  "incorrect_answers": [
+    "December 13, 1931",
+    "July 18, 1940",
+    "April 17, 1938"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626295"
+  },
+  "type": "multiple",
+  "difficulty": "hard",
+  "category": "Celebrities",
+  "question": "How tall is Tom Cruise?",
+  "correct_answer": "5&prime; 7&Prime;",
+  "incorrect_answers": [
+    "5&prime; 9&Prime;",
+    "5&prime; 4&Prime;",
+    "5&prime; 5&Prime;"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626296"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "Which famous New York Yankees outfielder did Marilyn Monroe marry?",
+  "correct_answer": "Joe DiMaggio",
+  "incorrect_answers": [
+    "Tino Martinez",
+    "Babe Ruth",
+    "Mason Williams"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626297"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "In what year did &quot;Bob Ross&quot; die?",
+  "correct_answer": "1995",
+  "incorrect_answers": [
+    "1986",
+    "1989",
+    "1997"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626298"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Celebrities",
+  "question": "By which name is Ramon Estevez better known as?",
+  "correct_answer": "Martin Sheen",
+  "incorrect_answers": [
+    "Charlie Sheen",
+    "Ramon Sheen",
+    "Emilio Estevez"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f9626299"
+  },
+  "type": "multiple",
+  "difficulty": "hard",
+  "category": "Celebrities",
+  "question": "Gabe Newell was born in which year?",
+  "correct_answer": "1962 ",
+  "incorrect_answers": [
+    "1970",
+    "1960",
+    "1972"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f962629a"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "Paul McCartney has always used his middle name. What is his real first name? ",
+  "correct_answer": "James",
+  "incorrect_answers": [
+    "John",
+    "Jack",
+    "Justin"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f962629b"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "What caused Jake Lloyd who played Anakin Skywalker in The Phantom Menace to quit acting?",
+  "correct_answer": "Bullying",
+  "incorrect_answers": [
+    "Criminal Record",
+    "Nomination for Worst Actor",
+    "Racism"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f962629c"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "Celebrities",
+  "question": "Marilyn Monroe was born on July 1, 1926.",
+  "correct_answer": "False",
+  "incorrect_answers": [
+    "True"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f962629d"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Celebrities",
+  "question": "What does film maker Dan Bell typically focus his films on?",
+  "correct_answer": "Abandoned Buildings and Dead Malls",
+  "incorrect_answers": [
+    "Historic Landmarks",
+    "Action Films",
+    "Documentaries "
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f962629e"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "Celebrities",
+  "question": "Tupac Shakur died due to complications from being stabbed in 1996.",
+  "correct_answer": "False",
+  "incorrect_answers": [
+    "True"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f962629f"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Celebrities",
+  "question": "Neil Hamburger is played by which comedian?",
+  "correct_answer": "Gregg Turkington",
+  "incorrect_answers": [
+    "Nathan Fielder",
+    "Tim Heidecker",
+    "Todd Glass"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f96262a0"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Celebrities",
+  "question": "Aubrey Graham is better known as",
+  "correct_answer": "Drake",
+  "incorrect_answers": [
+    "Travis Scott",
+    "Lil Wayne",
+    "2 Chainz"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f96262a1"
+  },
+  "type": "boolean",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "Michael Jackson had a pet python named &lsquo;Crusher&rsquo;.",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f96262a2"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "How much weight did Chris Pratt lose for his role as Star-Lord in &quot;Guardians of the Galaxy&quot;?",
+  "correct_answer": "60 lbs",
+  "incorrect_answers": [
+    "30 lbs",
+    "50 lbs",
+    "70 lbs"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f96262a3"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "What is generally considered to be William Shakespeare&#039;s birth date?",
+  "correct_answer": "April 23rd, 1564",
+  "incorrect_answers": [
+    "July 4th, 1409",
+    "September 29th, 1699",
+    "December 1st, 1750"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f96262a4"
+  },
+  "type": "multiple",
+  "difficulty": "hard",
+  "category": "Celebrities",
+  "question": "The eccentric natural philosopher Tycho Brahe kept what as a pet?",
+  "correct_answer": "Moose",
+  "incorrect_answers": [
+    "Dog",
+    "Bear",
+    "Goat"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f96262a5"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "How old was Muhammad Ali when he died?",
+  "correct_answer": "74",
+  "incorrect_answers": [
+    "61",
+    "He&#039;s still alive",
+    "56"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f96262a6"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "In which of these TV shows did the chef Gordon Ramsay not appear?",
+  "correct_answer": "Auction Hunters",
+  "incorrect_answers": [
+    "Ramsay&#039;s Kitchen Nightmares",
+    "Hotel Hell",
+    "Hell&#039;s Kitchen"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f96262a7"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "If he was still alive, in what year would Elvis Presley celebrate his 100th birthday?",
+  "correct_answer": "2035",
+  "incorrect_answers": [
+    "2030",
+    "2040",
+    "2045"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f96262a8"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Celebrities",
+  "question": "Which actress married Michael Douglas in 2000?",
+  "correct_answer": "Catherine Zeta-Jones",
+  "incorrect_answers": [
+    "Ruth Jones",
+    "Pam Ferris",
+    "Sara Sugarman"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f96262a9"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Celebrities",
+  "question": "Which celebrity announced his presidency in 2015?",
+  "correct_answer": "Kanye West",
+  "incorrect_answers": [
+    "Donald Trump",
+    "Leonardo DiCaprio",
+    "Miley Cyrus"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f96262aa"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "Before voicing Pearl in Steven Universe, Deedee Magno Hall was part of which American band?",
+  "correct_answer": "The Party",
+  "incorrect_answers": [
+    "The Weather Girls",
+    "The Pussycat Dolls",
+    "The Cheetah Girls"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f96262ab"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "In which situation was musician John Lennon assassinated?",
+  "correct_answer": "Attempting to enter the Dakota Apartments building",
+  "incorrect_answers": [
+    "During an impromptu walk through Central Park",
+    "Signing an autograph outside the Record Plant studio",
+    "Waiting outside a music venue in Manhattan following a gig"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8d7153311e14f96262ac"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Celebrities",
+  "question": "What is Doug Walker&#039;s YouTube name?",
+  "correct_answer": "The Nostalgia Critic",
+  "incorrect_answers": [
+    "The Angry Video Game Nerd",
+    "AngryJoeShow",
+    "The Cinema Snob"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d029482227f7"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "Entertainment: Music",
+  "question": "A Saxophone is a brass instrument.",
+  "correct_answer": "False",
+  "incorrect_answers": [
+    "True"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d029482227f8"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Entertainment: Music",
+  "question": "Which country does the band Rammstein hail from?",
+  "correct_answer": "Germany",
+  "incorrect_answers": [
+    "Austria",
+    "Armenia",
+    "Belgium"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d029482227f9"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "On the cover of &#039;Abbey Road,&#039; which of the Beatles is not wearing shoes?",
+  "correct_answer": "Paul McCartney",
+  "incorrect_answers": [
+    "Ringo Starr",
+    "John Lennon",
+    "George Harrison"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d029482227fa"
+  },
+  "type": "boolean",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "Ashley Frangipane performs under the stage name Halsey.",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d029482227fb"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Entertainment: Music",
+  "question": "Who was &quot;Kung Fu Fighting&quot; in 1974?",
+  "correct_answer": "Carl Douglas",
+  "incorrect_answers": [
+    "The Bee Gees",
+    "Heatwave",
+    "Kool &amp; the Gang"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d029482227fc"
+  },
+  "type": "multiple",
+  "difficulty": "hard",
+  "category": "Entertainment: Music",
+  "question": "Which of these songs was released in 1996?",
+  "correct_answer": "The Smashing Pumpkins - &quot;1979&quot;",
+  "incorrect_answers": [
+    "Prince - &quot;1999&quot;",
+    "James Blunt - &quot;1973&quot;",
+    "David Bowie - &quot;1984&quot;"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d029482227fd"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "Entertainment: Music",
+  "question": "John Williams composed the music for &quot;Star Wars&quot;.",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d029482227fe"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "Which of the following bands is Tom DeLonge not a part of?",
+  "correct_answer": "+44",
+  "incorrect_answers": [
+    "Box Car Racer",
+    "Blink-182",
+    "Angels &amp; Airwaves"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d029482227ff"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "Typically, how many keys are on a piano?",
+  "correct_answer": "88",
+  "incorrect_answers": [
+    "24",
+    "12",
+    "96"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222800"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "Which rapper had an album that went double platinum with no features?",
+  "correct_answer": "J. Cole",
+  "incorrect_answers": [
+    "Kendrick Lamar",
+    "Drake",
+    "Big Sean"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222801"
+  },
+  "type": "boolean",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "The 1969 Frank Sinatra Song &quot;My Way&quot; was ironically not written by him.",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222802"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Entertainment: Music",
+  "question": "Kanye West at 2009 VMA&#039;s interrupted which celebrity?",
+  "correct_answer": "Taylor Swift",
+  "incorrect_answers": [
+    "MF DOOM",
+    "Beyonce",
+    "Beck"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222803"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "In what year was Taylor Swift born?",
+  "correct_answer": "1989",
+  "incorrect_answers": [
+    "1988",
+    "1987",
+    "1990"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222804"
+  },
+  "type": "boolean",
+  "difficulty": "easy",
+  "category": "Entertainment: Music",
+  "question": "In 1993, Prince changed his name to an unpronounceable symbol because he was unhappy with his contract with Warner Bros.",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222805"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "Who wrote the musical composition, &quot;Rhapsody In Blue&quot;?",
+  "correct_answer": "George Gershwin",
+  "incorrect_answers": [
+    "Irving Berlin",
+    "Duke Ellington",
+    "Johnny Mandel"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222806"
+  },
+  "type": "multiple",
+  "difficulty": "hard",
+  "category": "Entertainment: Music",
+  "question": "What is the first track on the Dave Matthews Band album &quot;Before These Crowded Streets&quot;?",
+  "correct_answer": "Pantala Naga Pampa",
+  "incorrect_answers": [
+    "Stay (Wasting Time)",
+    "Rapunzel",
+    "Don&#039;t Drink The Water"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222807"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "From which country does the piano originate?",
+  "correct_answer": "Italy",
+  "incorrect_answers": [
+    "Germany",
+    "Austria",
+    "France"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222808"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "Who had a US and UK number 1 hit in 1962 with the instrumental, &#039;Telstar&#039;?",
+  "correct_answer": "The Tornados",
+  "incorrect_answers": [
+    "The Ventures",
+    "The Spotnicks",
+    "The Tremeloes"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222809"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "Which rock band released the album &quot;The Bends&quot; in March 1995?",
+  "correct_answer": "Radiohead",
+  "incorrect_answers": [
+    "Nirvana",
+    "Coldplay",
+    "U2"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d0294822280a"
+  },
+  "type": "boolean",
+  "difficulty": "hard",
+  "category": "Entertainment: Music",
+  "question": "The song &quot;Mystery Train&quot; was released by artist &quot;Little Junior&#039;s Blue Flames&quot; in 1953.",
+  "correct_answer": "True",
+  "incorrect_answers": [
+    "False"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d0294822280b"
+  },
+  "type": "multiple",
+  "difficulty": "hard",
+  "category": "Entertainment: Music",
+  "question": "The heavy metal band Black Sabbath hail from which English city?",
+  "correct_answer": "Birmingham",
+  "incorrect_answers": [
+    "Manchester",
+    "London",
+    "Newcastle-Upon-Tyne"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d0294822280c"
+  },
+  "type": "multiple",
+  "difficulty": "hard",
+  "category": "Entertainment: Music",
+  "question": "&quot;All the Boys&quot; by Panic! At the Disco was released as a bonus track on what album?",
+  "correct_answer": "Too Weird To Live, Too Rare To Die!",
+  "incorrect_answers": [
+    "A Fever You Can&#039;t Sweat Out",
+    "Death Of A Bachelor",
+    "Vices &amp; Virtues"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d0294822280d"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "Which of these is not an Ed Sheeran album?",
+  "correct_answer": "-",
+  "incorrect_answers": [
+    "+",
+    "X",
+    "&divide;"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d0294822280e"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "What song on ScHoolboy Q&#039;s album Black Face LP featured Kanye West?",
+  "correct_answer": "THat Part",
+  "incorrect_answers": [
+    "Neva CHange",
+    "Big Body",
+    "Blank Face"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d0294822280f"
+  },
+  "type": "boolean",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "Soulja Boy&#039;s &#039;Crank That&#039; won a Grammy for Best Rap Song in 2007.",
+  "correct_answer": "False",
+  "incorrect_answers": [
+    "True"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222810"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "The 1952 musical composition 4&#039;33&quot;, composed by prolific American composer John Cage, is mainly comprised of what sound?",
+  "correct_answer": "Silence",
+  "incorrect_answers": [
+    "Farts",
+    "People talking",
+    "Cricket chirps"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222811"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "What French artist/band is known for playing on the midi instrument &quot;Launchpad&quot;?",
+  "correct_answer": "Madeon",
+  "incorrect_answers": [
+    "Daft Punk ",
+    "Disclosure",
+    "David Guetta"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222812"
+  },
+  "type": "multiple",
+  "difficulty": "hard",
+  "category": "Entertainment: Music",
+  "question": "Which song in rapper Kanye West&#039;s album &quot;The Life of Pablo&quot; features Rihanna?",
+  "correct_answer": "Famous",
+  "incorrect_answers": [
+    "Wolves",
+    "Ultralight Beam",
+    "Highlights"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222813"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Entertainment: Music",
+  "question": "Which term best describes the connection of two sections of a musical piece through a transitional passage?",
+  "correct_answer": "Bridge",
+  "incorrect_answers": [
+    "Coda",
+    "Capo",
+    "Binary Form"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222814"
+  },
+  "type": "multiple",
+  "difficulty": "hard",
+  "category": "Entertainment: Music",
+  "question": "Which of these aliases has NOT been used by electronic musician Aphex Twin?",
+  "correct_answer": "Burial",
+  "incorrect_answers": [
+    "Caustic Window",
+    "Bradley Strider",
+    "GAK"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222815"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "What is the opening track on Lorde&#039;s Pure Heroine?",
+  "correct_answer": "Tennis Court",
+  "incorrect_answers": [
+    "Team",
+    "Royals",
+    "400 Lux"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222816"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Entertainment: Music",
+  "question": "Which famous artist featured on Rowdy Rebel&#039;s 2015 song &quot;Computers&quot;?",
+  "correct_answer": "Bobby Shmurda ",
+  "incorrect_answers": [
+    "Lil Wayne",
+    "Will.I.AM",
+    "Kendrick Lamar"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222817"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "In which city did American rap producer DJ Khaled originate from?",
+  "correct_answer": "Miami",
+  "incorrect_answers": [
+    "New York",
+    "Detroit",
+    "Atlanta"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222818"
+  },
+  "type": "multiple",
+  "difficulty": "hard",
+  "category": "Entertainment: Music",
+  "question": "Which of these songs is not by Tatsuro Yamashita?",
+  "correct_answer": "Lucky Lady Feel So Good ",
+  "incorrect_answers": [
+    "Merry-Go Round",
+    "Let&#039;s Dance Baby",
+    "Love Talkin&#039;"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222819"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "Which of the following music bands is not from Finland?",
+  "correct_answer": "Sabaton",
+  "incorrect_answers": [
+    "Apocalyptica",
+    "Waltari",
+    "Lordi"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d0294822281a"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "What was the name of the Wu-Tang Clan album Martin Shkreli bought for $2 million dollars?",
+  "correct_answer": "Once Upon a Time in Shaolin",
+  "incorrect_answers": [
+    "A Better Tomorrow",
+    "8 Diagrams",
+    "The Saga Continues"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d0294822281b"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "Who is the lead singer of The Lumineers?",
+  "correct_answer": "Wesley Schultz",
+  "incorrect_answers": [
+    "Jeremiah Fraites",
+    "Jay Van Dyke",
+    "Neyla Pekarek"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d0294822281c"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "The song &quot;Feel Good Inc.&quot; by British band Gorillaz features which hip hop group?",
+  "correct_answer": "De La Soul",
+  "incorrect_answers": [
+    "Public Enemy",
+    "OutKast",
+    "Cypress Hill"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d0294822281d"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "Which of these songs is NOT in The Beatles&#039; album &quot;Sgt. Pepper&#039;s Lonely Hearts Club Band&quot;?",
+  "correct_answer": "Strawberry Fields Forever",
+  "incorrect_answers": [
+    "Getting Better",
+    "Fixing a Hole",
+    "Lucy in the Sky with Diamonds"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d0294822281e"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "In what year did US band Weezer release Weezer (The White Album)?",
+  "correct_answer": "2016",
+  "incorrect_answers": [
+    "2001",
+    "2008",
+    "2019"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d0294822281f"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Entertainment: Music",
+  "question": "Who was featured in the song &quot;Words&quot; by Feint? ",
+  "correct_answer": "Laura Brehm",
+  "incorrect_answers": [
+    "Anna Yvette ",
+    "Danyka Nadeau",
+    "Veela"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222820"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "Moby, an American DJ, singer, and musician, achieved worldwide success for the 1999 release of which of the following albums?",
+  "correct_answer": "Play",
+  "incorrect_answers": [
+    "Everything Is Wrong",
+    "Moby",
+    "18"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222821"
+  },
+  "type": "boolean",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "The band &quot;Panic! At the Disco&quot; has released 4 albums total",
+  "correct_answer": "False",
+  "incorrect_answers": [
+    "True"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222822"
+  },
+  "type": "multiple",
+  "difficulty": "hard",
+  "category": "Entertainment: Music",
+  "question": "What is the stage name of New Zealand singer Phillipa &quot;Pip&quot; Brown?",
+  "correct_answer": "Ladyhawke",
+  "incorrect_answers": [
+    "Lorde",
+    "Kesha",
+    "Anika Moa"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222823"
+  },
+  "type": "boolean",
+  "difficulty": "hard",
+  "category": "Entertainment: Music",
+  "question": "Pete Townshend&#039;s solo album, &quot;White City: A Novel&quot;, is set in the metropolitan area of Chicago.",
+  "correct_answer": "False",
+  "incorrect_answers": [
+    "True"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222824"
+  },
+  "type": "multiple",
+  "difficulty": "hard",
+  "category": "Entertainment: Music",
+  "question": "Which of these artists did NOT feature in the fitfh studio album &quot;Humanz&quot; by British virtual band Gorillaz?",
+  "correct_answer": "Snoop Dogg",
+  "incorrect_answers": [
+    "Vince Staples",
+    "Pusha T",
+    "Danny Brown"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222825"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Entertainment: Music",
+  "question": "What was Rage Against the Machine&#039;s debut album?",
+  "correct_answer": "Rage Against the Machine",
+  "incorrect_answers": [
+    "Evil Empire",
+    "Bombtrack",
+    "The Battle Of Los Angeles"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222826"
+  },
+  "type": "multiple",
+  "difficulty": "easy",
+  "category": "Entertainment: Music",
+  "question": "Who is the lead singer of the band Coldplay?",
+  "correct_answer": "Chris Martin",
+  "incorrect_answers": [
+    "Chris Isaak",
+    "Chris Wallace",
+    "Chris Connelly"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222827"
+  },
+  "type": "multiple",
+  "difficulty": "hard",
+  "category": "Entertainment: Music",
+  "question": "Which of these songs is NOT included in the Suicide Squad OST?",
+  "correct_answer": "Skies on Fire - AC/DC",
+  "incorrect_answers": [
+    "Heathens - Twenty One Pilots",
+    "Without Me - Eminem",
+    "Fortunate Son - Creedence Clearwater Revival"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683c8da36179d02948222828"
+  },
+  "type": "multiple",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "Which Iron Maiden album did the song &quot;Dream of Mirrors&quot; feature in?",
+  "correct_answer": "Brave New World",
+  "incorrect_answers": [
+    "Dance of Death",
+    "A Matter of Life and Death",
+    "Somewhere in Time"
+  ],
+  "__v": 0
+}]

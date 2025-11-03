@@ -1,0 +1,19 @@
+.container {
+    margin: 5% 30% 10px 30%;
+    padding: 20px;
+    border-radius: 25px;
+    background-color: rgba(128, 0, 128, 0.3);
+}
+
+.leaderboard {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: purple;
+}
+
+@media screen and (max-width: 500px) {
+    .container {
+        margin: 10%;
+    }
+}
